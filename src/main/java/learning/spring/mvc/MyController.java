@@ -4,11 +4,13 @@ import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.RequestMapping;
 
 @Controller
+@RequestMapping("/footwear")
 public class MyController {
 
 	@RequestMapping
 	public String grettings() {
 		System.out.println("Controller.mygreetings()");
-		return "welcome";
+		return "footwear-home";
 	}
+	
 }

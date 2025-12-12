@@ -1,5 +1,5 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
-	pageEncoding="UTF-8"%>
+    pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,6 +7,6 @@
 <title>Insert title here</title>
 </head>
 <body bgcolor="green">
-	<h2>This is the first spring MVC program.......</h2>
+<h1>Welcome to spring MVC first program........</h1>
 </body>
 </html>

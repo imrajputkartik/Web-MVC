@@ -6,7 +6,7 @@
 <meta charset="UTF-8">
 <title>Insert title here</title>
 </head>
-<body bgcolor="green">
-<h1>Welcome to spring MVC first program........</h1>
+<body bgcolor="yellow">
+<h1>this is footwear portion</h1>
 </body>
 </html>
