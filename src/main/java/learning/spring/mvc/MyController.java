@@ -12,5 +12,11 @@ public class MyController {
 		System.out.println("Controller.mygreetings()");
 		return "footwear-home";
 	}
+
 	
+	public String admin() {
+		System.out.println("Controller.admin()");
+		return "admin";
+	}
+
 }

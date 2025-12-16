@@ -7,10 +7,14 @@ import org.springframework.web.bind.annotation.RequestMapping;
 @RequestMapping("/electronics")
 public class MyController3 {
 
-	@RequestMapping
+	@RequestMapping(value="/electronics")
 	public String grettings() {
 		System.out.println("Controller.mygreetings()");
 		return "electronic-home";
 	}
 	
+	public String admin() {
+		System.out.println("Controller.admin()");
+		return "admin";
+	}
 }

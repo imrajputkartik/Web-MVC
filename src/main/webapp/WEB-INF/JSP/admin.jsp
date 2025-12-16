@@ -8,5 +8,6 @@
 </head>
 <body bgcolor="pink">
 	<h2>This is admin portion.....</h2>
+	<h2>userName is: ${userName}</h2>
 </body>
 </html>
