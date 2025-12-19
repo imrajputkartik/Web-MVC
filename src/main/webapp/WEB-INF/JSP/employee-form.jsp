@@ -8,7 +8,7 @@
 </head>
 <body bgcolor="grey">
 	<h3>Employee Form</h3>
-	<form action="${pageContext.request.contextPath}/getEmp" method="post">
+	<form action="${pageContext.request.contextPath}/saveEmp" method="post">
 		<label for="name">Name:</label> 
 		<input type="text" id="name" name="name"><br><br>
 		<label for="department">Department:</label> 

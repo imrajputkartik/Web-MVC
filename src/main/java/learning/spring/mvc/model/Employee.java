@@ -2,6 +2,7 @@ package learning.spring.mvc.model;
 
 public class Employee {
 
+	private int id;
 	private String name, department;
 	private int age;
 
@@ -12,11 +13,20 @@ public class Employee {
 		// TODO Auto-generated constructor stub
 	}
 
-	public Employee(String name, String department, int age) {
+	public Employee(int id, String name, String department, int age) {
 		super();
+		this.id = id;
 		this.name = name;
 		this.department = department;
 		this.age = age;
+	}
+
+	public int getId() {
+		return id;
+	}
+
+	public void setId(int id) {
+		this.id = id;
 	}
 
 	public String getName() {
