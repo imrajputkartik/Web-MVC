@@ -7,9 +7,10 @@
 <title>Insert title here</title>
 </head>
 <body>
-	<h1>Id: ${emp.id}</h1>
-	<h1>Name: ${emp.name}</h1>
-	<h1>Department: ${emp.department}</h1>
-	<h1>Age: ${emp.age}</h1>
+	<h1>Employee Profile........</h1>
+	<h2>Employee Id: ${emp.id}</h2>
+	<h2>Employee Name: ${emp.name}</h2>
+	<h2>Employee Department: ${emp.department}</h2>
+	<h2>Employee Age: ${emp.age}</h2>
 </body>
 </html>
